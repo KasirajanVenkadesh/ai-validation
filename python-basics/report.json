@@ -1,0 +1,6 @@
+[
+    {"test":"Login","status":"passed"},
+    {"test":"Checkout","status":"failed","error":"Timeout"},
+    {"test":"Search","status":"failed","error":"Wrong Result Count"},
+    {"test":"Cart","status":"skipped","error":"Item Not Found"}
+]
