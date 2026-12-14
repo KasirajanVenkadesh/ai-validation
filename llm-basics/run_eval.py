@@ -6,14 +6,24 @@ from ollama import chat
 from pydantic import BaseModel, ValidationError
 
 RUNS = 3            # how many times each report is run
-TEMPERATURE = 0     # 0 = least random; try 0.8 later
+TEMPERATURE = 0    # 0 = least random;
 
 SYSTEM_PROMPT = (
     "You triage software bug reports. "
-    "severity: critical if users cannot complete a core task such as paying, "
-    "high if a major feature is broken, medium if there is a workaround, low if cosmetic. "
+    "severity: "
+    "critical only if most users cannot pay or log in, or there is data loss, "
+    "a security breach or customers are charged wrongly; "
+    "high if a major feature is broken for many users but paying and logging in still work; "
+    "medium if a feature is broken or degraded for some users or has a workaround; "
+    "low if cosmetic, such as a typo or alignment. "
     "summary: one sentence. "
     "steps: 3 to 5 steps to reproduce the bug, not troubleshooting advice."
+    
+    # "You triage software bug reports. "
+    # "severity: critical if users cannot complete a core task such as paying, "
+    # "high if a major feature is broken, medium if there is a workaround, low if cosmetic. "
+    # "summary: one sentence. "
+    # "steps: 3 to 5 steps to reproduce the bug, not troubleshooting advice."
 )
 
 

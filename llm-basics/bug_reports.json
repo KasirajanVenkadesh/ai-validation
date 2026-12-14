@@ -4,5 +4,19 @@
   {"id": 3, "report": "Search results are empty when the query contains an ampersand. Users can still browse by category.", "expected": "medium"},
   {"id": 4, "report": "Order history page fails to load for all users and shows a 500 error.", "expected": "high"},
   {"id": 5, "report": "Password reset emails are never delivered, so locked-out users cannot log in.", "expected": "critical"},
-  {"id": 6, "report": "The logo is 2 pixels off-centre on the mobile login page.", "expected": "low"}
+  {"id": 6, "report": "The logo is 2 pixels off-centre on the mobile login page.", "expected": "low"},
+  {"id": 7, "report": "The 'Add to Cart' button is unresponsive on the product page for some users.", "expected": "high"},
+  {"id": 8, "report": "The 'Forgot Password' link leads to a 404 page.", "expected": "medium"},
+  {"id": 9, "report": "The checkout page takes more than 30 seconds to load, causing timeouts for users.", "expected": "high"},
+  {"id": 10, "report": "The search bar does not return results for queries with special characters like '@' or '#'.", "expected": "medium"},
+  {"id": 11, "report": "The 'Apply Coupon' button does not work when a valid coupon code is entered.", "expected": "high"},
+  {"id": 12, "report": "The 'Contact Us' form does not submit and shows a generic error message.", "expected": "medium"},
+  {"id": 13, "report": "The website's main banner image is broken and does not display on the homepage.", "expected": "low"},
+  {"id": 14, "report": "Users are unable to update their profile information due to a server error.", "expected": "high"},
+  {"id": 15, "report": "The 'View Cart' link redirects to the homepage instead of the cart page.", "expected": "medium"},
+  {"id": 16, "report": "The 'Sign Up' button is not visible on mobile devices.", "expected": "low"},
+  {"id": 17, "report": "The payment gateway returns an error for all credit card transactions.", "expected": "critical"},
+  {"id": 18, "report": "The 'Track Order' feature does not display any tracking information.", "expected": "medium"},
+  {"id": 19, "report": "The website's search functionality is case-sensitive and misses results for lowercase queries.", "expected": "medium"},
+  {"id": 20, "report": "The 'Subscribe to Newsletter' checkbox does not save the user's preference.", "expected": "low"}
 ]
