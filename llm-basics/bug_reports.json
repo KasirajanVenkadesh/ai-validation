@@ -1,0 +1,8 @@
+[
+  {"id": 1, "report": "Checkout button does nothing after applying a coupon. Customers cannot pay.", "expected": "critical"},
+  {"id": 2, "report": "The footer copyright year shows 2024 instead of 2026.", "expected": "low"},
+  {"id": 3, "report": "Search results are empty when the query contains an ampersand. Users can still browse by category.", "expected": "medium"},
+  {"id": 4, "report": "Order history page fails to load for all users and shows a 500 error.", "expected": "high"},
+  {"id": 5, "report": "Password reset emails are never delivered, so locked-out users cannot log in.", "expected": "critical"},
+  {"id": 6, "report": "The logo is 2 pixels off-centre on the mobile login page.", "expected": "low"}
+]
