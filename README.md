@@ -44,3 +44,10 @@ Findings:
 - Fixed-size chunking cut a keyword across a boundary and missed one question; the difference is one question, so the sample is too small to generalise.
 - Similarity scores for unanswerable questions (0.50 to 0.67) overlap with answerable ones (0.66 to 0.79), so a score cutoff cannot reliably detect "no answer".
 - Near-miss questions (production vs staging passwords) are a hallucination risk for the generation step.
+
+### Generation test (llama3.2, temperature 0, top 2 chunks)
+
+12 questions: 9 answerable, 3 with no answer in the document.
+- All 3 unanswerable questions were refused correctly, including a near-miss (production vs staging passwords).
+- 9 answerable: 6 fully correct, 3 with problems that keyword checks would miss: 1 oversimplified a rule (test data on Tuesday), 1 widened a restriction (Friday afternoons became Friday), 1 dropped the word "normally".
+- Lesson: fluent answers can overgeneralise; checks need written expected answers, not just keywords.
