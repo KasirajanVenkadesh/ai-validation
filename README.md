@@ -30,3 +30,17 @@ Files:
 
 ### Next
 Add examples to the prompt, review borderline labels, and test on new reports not used for tuning.
+
+## rag-basics: chunking and retrieval
+
+Embeds a made-up test environment guide with nomic-embed-text and tests which chunk is retrieved for 12 questions (9 answerable, 3 with no answer in the document).
+
+| Chunking method | Chunks | Retrieval accuracy |
+|---|---|---|
+| Fixed 300 characters, overlap 50 | 4 | 8/9 (89%) |
+| By paragraph | 6 | 9/9 (100%) |
+
+Findings:
+- Fixed-size chunking cut a keyword across a boundary and missed one question; the difference is one question, so the sample is too small to generalise.
+- Similarity scores for unanswerable questions (0.50 to 0.67) overlap with answerable ones (0.66 to 0.79), so a score cutoff cannot reliably detect "no answer".
+- Near-miss questions (production vs staging passwords) are a hallucination risk for the generation step.

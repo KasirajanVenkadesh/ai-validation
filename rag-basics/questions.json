@@ -1,0 +1,14 @@
+[
+  {"question": "Will my test data still exist on Tuesday?", "keyword": "Monday"},
+  {"question": "How long can I keep the same password on staging?", "keyword": "30 days"},
+  {"question": "Who do I contact to get a login for the test system?", "keyword": "ticket"},
+  {"question": "Are real credit cards accepted for test payments?", "keyword": "blocked"},
+  {"question": "Can I run a stress test on Friday?", "keyword": "Friday"},
+  {"question": "How far ahead must a performance test be booked?", "keyword": "two days"},
+  {"question": "How soon will a new account be ready?", "keyword": "one working day"},
+  {"question": "Where do I find the approved test card numbers?", "keyword": "wiki"},
+  {"question": "What time does the refresh happen?", "keyword": "06:00"},
+  {"question": "How long do passwords last on production?", "keyword": null},
+  {"question": "Who approves load tests?", "keyword": null},
+  {"question": "What is the office wifi password?", "keyword": null}
+]
