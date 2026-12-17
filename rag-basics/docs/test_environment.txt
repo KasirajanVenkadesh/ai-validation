@@ -1,0 +1,11 @@
+Test Environment Guide
+
+The staging environment is refreshed every Monday at 06:00. Any data created during the week is deleted during the refresh, so do not rely on test accounts surviving past Sunday night.
+
+To request a new test account, raise a ticket in the QA support board and choose the category "Account request". Accounts are normally created within one working day.
+
+Login problems on staging are usually caused by an expired password. Passwords on staging expire every 30 days. Use the reset link on the login page to set a new one.
+
+The payment sandbox accepts only the test card numbers listed in the payments wiki. Real card numbers are blocked and will return an error.
+
+Performance tests must be scheduled at least two days in advance, because they share the staging servers with the integration tests. Do not run load tests on Friday afternoons.
