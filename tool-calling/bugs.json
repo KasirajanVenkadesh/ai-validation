@@ -1,0 +1,8 @@
+[
+  {"id": "BUG-101", "title": "Login fails with special characters", "severity": "high", "status": "Open", "assignee": "Aoife"},
+  {"id": "BUG-102", "title": "Typo on the settings page", "severity": "low", "status": "Closed", "assignee": "Ravi"},
+  {"id": "BUG-103", "title": "Checkout times out on slow networks", "severity": "critical", "status": "In Progress", "assignee": "Aoife"},
+  {"id": "BUG-104", "title": "Search returns wrong result count", "severity": "medium", "status": "Open", "assignee": "Chen"},
+  {"id": "BUG-105", "title": "Profile photo upload shows no error on failure", "severity": "medium", "status": "In Progress", "assignee": "Ravi"},
+  {"id": "BUG-106", "title": "Cart icon misaligned on mobile", "severity": "low", "status": "Open", "assignee": "Chen"}
+]
