@@ -1,0 +1,16 @@
+name: tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Build the test image
+        run: docker build -t ai-validation-tests .
+
+      - name: Run the tests in the container
+        run: docker run --rm ai-validation-tests
