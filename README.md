@@ -67,3 +67,10 @@ Findings:
 - It called a tool for an unrelated question (capital of France). This was harmless only because both tools are read-only.
 - For a missing bug it guessed instead of clearly reporting "not found".
 - Limits: very small question set, one run, one small model.
+
+## Docker and CI
+
+- `Dockerfile`: packages the `python-basics` tests in a Python 3.11 container, so they run the same way on any machine.
+- `.github/workflows/tests.yml`: GitHub Actions builds the image and runs the tests on every push and pull request.
+- Currently covers 11 tests (report reader and API checks). The LLM, RAG and MCP checks need a local Ollama model, so they run on my machine only and are not in the pipeline.
+- Known limit: `test_api.py` calls a public website, so a network problem there can fail the pipeline even when the code is fine.
