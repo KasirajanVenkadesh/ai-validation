@@ -51,3 +51,19 @@ Findings:
 - All 3 unanswerable questions were refused correctly, including a near-miss (production vs staging passwords).
 - 9 answerable: 6 fully correct, 3 with problems that keyword checks would miss: 1 oversimplified a rule (test data on Tuesday), 1 widened a restriction (Friday afternoons became Friday), 1 dropped the word "normally".
 - Lesson: fluent answers can overgeneralise; checks need written expected answers, not just keywords.
+
+## tool-calling and mcp-basics
+
+- `mcp-basics/bugs_server.py`: an MCP server with two read-only tools (`get_bug`, `list_bugs`) that read bug data from `tool-calling/bugs.json`.
+- `mcp-basics/mcp_client.py`: calls the tools directly and checks the results, including errors for a missing bug and missing input.
+- `mcp-basics/ask_bugs.py`: connects a local model (llama3.2 via Ollama) to the MCP tools and checks which tool it chooses from plain questions.
+
+### Findings (6 questions, 1 run, temperature 0)
+
+- Tool choice was correct on 3 of 6 questions.
+- For a specific bug ID, the model once chose the list tool instead of the lookup tool.
+- Once it was given the right data and still said it did not know the answer.
+- It mentioned a "list I provided earlier" that never existed.
+- It called a tool for an unrelated question (capital of France). This was harmless only because both tools are read-only.
+- For a missing bug it guessed instead of clearly reporting "not found".
+- Limits: very small question set, one run, one small model.
